@@ -1,7 +1,7 @@
 # mennanonihongo-shokyu-2-mondai-no-taimu-rain-pureirisuto
 ## 大家的日本語 初級Ⅱ 改訂版 - 線上音檔閱聽
 
-本頁面資料引用自「[大家的日本語 初級I 改訂版](https://www.dahhsin.com.tw/bookIntro.php?lv01_type=Japan-s01&prd_id=E161) 」提供的[線上音檔](https://www.dahhsin.com.tw/bookIntro_vw01.php?vw01_type=voice&prod_serialid=P1509250001603a) 中的部分，其中「問題」的每個音檔有很多問題可以聽，但如果要單題重覆閱聽就不是很方便。
+本頁面資料引用自「[大家的日本語 初級Ⅱ 改訂版](https://www.dahhsin.com.tw/bookIntro.php?lv01_type=Japan-s01&prd_id=E161) 」提供的[線上音檔](https://www.dahhsin.com.tw/bookIntro_vw01.php?vw01_type=voice&prod_serialid=P1509250001603a) 中的部分，其中「問題」的每個音檔有很多問題可以聽，但如果要單題重覆閱聽就不是很方便。
 
 為了改善此狀況，就以人工方式，依照時間軸逐題建立列表，這樣就能方便單題重覆閱聽。
 
